@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة jupyter_server_proxy للغة APL
 
 مكتبة jupyter_server_proxy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyter_server_proxy`.
